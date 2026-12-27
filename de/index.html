@@ -7,7 +7,10 @@
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../images/logo-icona.jpg">
 
-    <!-- Primary SEO Meta Tags -->
+    <!-- Preload Hero Image -->
+    <link rel="preload" as="image" href="../images/hero-erice.jpg">
+
+    <!-- Primary SEO Meta Tags (German) -->
     <title>EriceIn Appartamenti | Apartments Platani & Pergusa in Erice Casa Santa (800m zum Meer)</title>
     <meta name="description" content="Buchen Sie die Ferienwohnungen Platani und Pergusa in Erice Casa Santa (Via Alcantara, 28), 800m vom Meer entfernt. 1 bis 5 Gäste, ausgestatteter Gemeinschaftspatio und kostenlose Parkplätze. CIN: IT081008C2DJACVO3G - IT081008C2M3QU2WF9.">
     <meta name="keywords" content="EriceIn Appartamenti, Ferienwohnung Erice Casa Santa, Apartment Erice Meer, Apartment Platani, Apartment Pergusa, Unterkunft Trapani Erice">
@@ -62,7 +65,7 @@
         }
     </script>
 
-    <!-- Structured Data JSON-LD (Schema.org) -->
+    <!-- Structured Data JSON-LD (LodgingBusiness) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -95,7 +98,8 @@
       },
       "sameAs": [
         "https://www.booking.com/hotel/it/ericemareappartamenti.it.html",
-        "https://www.airbnb.it/rooms/1217257777248097925"
+        "https://www.airbnb.it/rooms/1217257777248097925",
+        "https://maps.app.goo.gl/1wGCnWvT7bAyXJyu7"
       ],
       "aggregateRating": {
         "@type": "AggregateRating",
@@ -109,6 +113,64 @@
       ]
     }
     </script>
+
+    <!-- Structured Data FAQPage (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie weit sind das Meer und die Seilbahn nach Erice entfernt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Apartments liegen 800 Meter vom Meer und den Sandstränden von Erice Casa Santa entfernt (ca. 10 Gehminuten). Die Seilbahn Erice-Trapani und der Hafen für die Ägadischen Inseln sind nur wenige Autominuten entfernt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist das Parken inklusive und kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, direkt vor der Unterkunft stehen bequeme kostenlose Parkplätze zur Verfügung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Gäste passen in Platani und Pergusa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beide Apartments bieten bequem Platz für 1 bis 5 Personen. Für größere Familien oder Gruppen bis 10 Gäste können beide zusammen gebucht werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist der Patio privat oder gemeinsam genutzt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der ausgestattete Patio wird von den Apartments Platani und Pergusa gemeinsam genutzt – ideal für Frühstück im Freien oder zum Entspannen nach dem Strand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Ausstattung ist in den Apartments enthalten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jedes Apartment verfügt über kostenloses WLAN, Klimaanlage, eine voll ausgestattete Küche (Geschirr, Kühlschrank, Kaffeemaschine) und Zugang zum gemeinsamen Patio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie funktionieren Check-in, Check-out und Direktbuchung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schreiben Sie Salvatore (+39 320 7062529) oder Anna (+39 320 4986529) direkt per WhatsApp oder nutzen Sie das Formular auf dieser Seite – wir stimmen die Ankunftszeiten gerne ab und bieten den besten Preis ohne Provisionen."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body class="bg-brand-sand text-slate-800 font-sans antialiased selection:bg-brand-gold selection:text-white">
 
@@ -116,7 +178,6 @@
     <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
             
-            <!-- Brand Logo -->
             <a href="#home" class="flex items-center gap-3 shrink-0 group">
                 <img src="../images/logo-icona.jpg" 
                      alt="EriceIn Appartamenti Icon" 
@@ -128,23 +189,23 @@
                 </div>
             </a>
 
-            <!-- Desktop Navigation -->
-            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-700">
+            <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-slate-700">
                 <a href="#posizione" class="hover:text-brand-navy transition-colors">Lage</a>
                 <a href="#appartamenti" class="hover:text-brand-navy transition-colors">Apartments</a>
                 <a href="#patio" class="hover:text-brand-navy transition-colors">Komfort & Services</a>
                 <a href="#luoghi" class="hover:text-brand-navy transition-colors">Sehenswürdigkeiten</a>
                 <a href="#recensioni" class="hover:text-brand-navy transition-colors">Bewertungen</a>
+                <a href="#faq" class="hover:text-brand-navy transition-colors">FAQ</a>
                 <a href="#contatti" class="hover:text-brand-navy transition-colors">Kontakt</a>
             </nav>
 
-            <!-- Language Switcher & CTA -->
+            <!-- Language Switcher -->
             <div class="flex items-center gap-3">
                 <div class="flex items-center bg-slate-100 p-1 rounded-full border border-slate-200 text-xs font-semibold">
                     <a href="../" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">IT</a>
                     <a href="../en/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">EN</a>
                     <a href="../fr/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">FR</a>
-                    <a href="../de/" class="px-2 py-1 rounded-full transition-all bg-brand-navy text-white">DE</a>
+                    <a href="./" class="px-2 py-1 rounded-full transition-all bg-brand-navy text-white">DE</a>
                     <a href="../pl/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">PL</a>
                 </div>
 
@@ -152,20 +213,19 @@
                     <span>Buchen</span>
                 </a>
 
-                <!-- Mobile Menu Toggle -->
                 <button type="button" id="mobile-menu-btn" aria-label="Menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
                     <i class="fa-solid fa-bars text-xl"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3 shadow-lg">
             <a href="#posizione" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">Lage</a>
             <a href="#appartamenti" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">Apartments</a>
             <a href="#patio" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">Komfort & Services</a>
             <a href="#luoghi" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">Sehenswürdigkeiten</a>
             <a href="#recensioni" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">Bewertungen</a>
+            <a href="#faq" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">FAQ</a>
             <a href="#contatti" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy">Kontakt</a>
         </div>
     </header>
@@ -174,6 +234,8 @@
     <section id="home" class="relative pt-20 min-h-[85vh] flex items-center justify-center overflow-hidden bg-brand-navy">
         <img src="../images/hero-erice.jpg" 
              alt="Blick auf Erice Casa Santa in Meeresnähe" 
+             width="1600" height="900"
+             fetchpriority="high"
              class="absolute inset-0 w-full h-full object-cover opacity-45"
              onerror="this.onerror=null; this.src='https://placehold.co/1600x900/0F3D6E/FFFFFF?text=EriceIn+Appartamenti+-+Erice+Casa+Santa';">
         <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/70 via-brand-navy/45 to-brand-navy-dark/85"></div>
@@ -185,7 +247,7 @@
             </span>
 
             <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                <span>Ihre Entspannung zwischen dem Meer von Erice und dem Charme des Dorfes</span>
+                Ihre Entspannung zwischen dem Meer von Erice und dem Charme des Dorfes
             </h1>
 
             <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed mb-10">
@@ -194,27 +256,25 @@
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#appartamenti" class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-gold hover:bg-brand-gold-light text-white font-semibold shadow-lg transition-all">
-                    <span>Apartments entdecken</span>
+                    Apartments entdecken
                 </a>
                 <a href="#contatti" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold transition-all">
-                    <span>Verfügbarkeit anfragen</span>
+                    Verfügbarkeit anfragen
                 </a>
             </div>
 
             <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
                 <a href="https://wa.me/393207062529?text=Hallo%20Salvatore%2C%20ich%20h%C3%A4tte%20gerne%20Informationen%20zu%20den%20EriceIn%20Apartments" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
+                   target="_blank" rel="noopener noreferrer"
                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-md transition-all">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Gastgeber Salvatore • 320 7062529</span>
+                    <span>Gastgeber Salvatore • +39 320 7062529</span>
                 </a>
                 <a href="https://wa.me/393204986529?text=Hallo%20Anna%2C%20ich%20h%C3%A4tte%20gerne%20Informationen%20zu%20den%20EriceIn%20Apartments" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
+                   target="_blank" rel="noopener noreferrer"
                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-md transition-all">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Gastgeberin Anna • 320 4986529</span>
+                    <span>Gastgeberin Anna • +39 320 4986529</span>
                 </a>
             </div>
         </div>
@@ -266,6 +326,7 @@
                     <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                         <img src="../images/patio-comune.jpg" 
                              alt="Ausgestatteter Gemeinschaftspatio bei EriceIn Appartamenti" 
+                             width="800" height="600"
                              loading="lazy" decoding="async"
                              class="w-full h-[420px] object-cover"
                              onerror="this.onerror=null; this.src='https://placehold.co/800x600/E2E8F0/0F3D6E?text=Gemeinschaftspatio';">
@@ -343,7 +404,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="../images/erice-vetta.jpg" alt="Erice Vetta" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Erice+Vetta';">
+                        <img src="../images/erice-vetta.jpg" alt="Erice Vetta" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-cable-car"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
@@ -353,7 +414,7 @@
                 </article>
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="../images/isole-egadi.jpg" alt="Ägadische Inseln" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Aegadische+Inseln';">
+                        <img src="../images/isole-egadi.jpg" alt="Ägadische Inseln" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-ship"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
@@ -363,7 +424,7 @@
                 </article>
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="../images/san-vito-lo-capo.jpg" alt="San Vito Lo Capo" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=San+Vito+Lo+Capo';">
+                        <img src="../images/san-vito-lo-capo.jpg" alt="San Vito Lo Capo" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-umbrella-beach"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
@@ -373,7 +434,7 @@
                 </article>
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="../images/segesta.jpg" alt="Segesta" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Segesta';">
+                        <img src="../images/segesta.jpg" alt="Segesta" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-landmark"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
@@ -383,7 +444,7 @@
                 </article>
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group sm:col-span-2 lg:col-span-2">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="../images/saline-trapani.jpg" alt="Salinen von Trapani" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/1200x500/0F3D6E/B08D57?text=Salinen+von+Trapani';">
+                        <img src="../images/saline-trapani.jpg" alt="Salinen von Trapani" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-sun"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
@@ -433,8 +494,7 @@
                         <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Alles, Anna Maria ist sehr freundlich, perfekte Lage und praktisch für alles."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
-                        <span class="font-bold text-brand-navy">Simone (Italien)</span>
-                        <span class="text-slate-500">Apartment Pergusa</span>
+                        <span class="font-bold text-brand-navy">Simone (Italien)</span><span class="text-slate-500">Apartment Pergusa</span>
                     </div>
                 </article>
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
@@ -446,8 +506,7 @@
                         <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Schönes, komplettes, sauberes und modernes Haus. Wir haben uns wirklich sehr wohl gefühlt."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
-                        <span class="font-bold text-brand-navy">Lucia</span>
-                        <span class="text-slate-500">Apartment Platani</span>
+                        <span class="font-bold text-brand-navy">Lucia</span><span class="text-slate-500">Apartment Platani</span>
                     </div>
                 </article>
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
@@ -459,49 +518,84 @@
                         <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Die Lage, die einfache Parkmöglichkeit, die praktisch neue Unterkunft mit allem, was man für einen Aufenthalt braucht."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
-                        <span class="font-bold text-brand-navy">Elena (Italien)</span>
-                        <span class="text-slate-500">Apartment Pergusa</span>
+                        <span class="font-bold text-brand-navy">Elena (Italien)</span><span class="text-slate-500">Apartment Pergusa</span>
                     </div>
                 </article>
-                <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <span class="px-2.5 py-1 rounded-full bg-[#FF5A5F]/10 text-[#FF5A5F] text-[11px] font-bold">Airbnb</span>
-                        </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Geräumiges und komfortables Apartment, Kaffee mit Kaffeemaschine angeboten."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ SECTION ==================== -->
+    <section id="faq" class="py-20 lg:py-24 bg-white border-t border-slate-200/70">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-gold font-semibold uppercase tracking-widest text-xs">Nützliche Informationen</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-navy mt-2 mb-4">Häufig gestellte Fragen</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Alles, was Sie für Ihren Aufenthalt in Erice Casa Santa wissen müssen.</p>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
+                        <span>Wie weit sind das Meer und die Seilbahn nach Erice entfernt?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4">
+                        Die Apartments liegen 800 Meter vom Meer und den Sandstränden von Erice Casa Santa entfernt (ca. 10 Gehminuten). Die Seilbahn Erice-Trapani und der Hafen für die Ägadischen Inseln sind nur wenige Autominuten entfernt.
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
-                        <span class="font-bold text-brand-navy">Daniele</span>
-                        <span class="text-slate-500">Apartment Platani</span>
+                </details>
+
+                <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
+                        <span>Ist das Parken inklusive und kostenlos?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4">
+                        Ja, direkt vor der Unterkunft stehen bequeme kostenlose Parkplätze zur Verfügung.
                     </div>
-                </article>
-                <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <span class="px-2.5 py-1 rounded-full bg-[#003580]/10 text-[#003580] text-[11px] font-bold">Booking.com</span>
-                        </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Toller Empfang, Sauberkeit und alles Nötige für das Frühstück während des Aufenthalts."</p>
+                </details>
+
+                <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
+                        <span>Wie viele Gäste passen in Platani und Pergusa?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4">
+                        Beide Apartments bieten bequem Platz für 1 bis 5 Personen. Für größere Familien oder Gruppen bis 10 Gäste können beide zusammen gebucht werden.
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
-                        <span class="font-bold text-brand-navy">Emanuele (Italien)</span>
-                        <span class="text-slate-500">Apartment Pergusa</span>
+                </details>
+
+                <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
+                        <span>Ist der Patio privat oder gemeinsam genutzt?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4">
+                        Der ausgestattete Patio wird von den Apartments Platani und Pergusa gemeinsam genutzt – ideal für Frühstück im Freien oder zum Entspannen nach dem Strand.
                     </div>
-                </article>
-                <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <span class="px-2.5 py-1 rounded-full bg-[#FF5A5F]/10 text-[#FF5A5F] text-[11px] font-bold">Airbnb</span>
-                        </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Apartment im Erdgeschoss, funktional, sehr sauber, Bett bei unserer Ankunft gemacht... Man kann das Auto problemlos kostenlos vor dem Apartment an der Straße parken."</p>
+                </details>
+
+                <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
+                        <span>Wie kommt man zu den Ägadischen Inseln?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4 space-y-2">
+                        <p>Fahren Sie mit dem Auto zum kostenlosen Parkplatz Piazzale Ilio und nehmen Sie den kostenlosen Shuttle Linie 2 (werktags) zwischen Terminal – Via Ilio – Hafen. An Sonn- und Feiertagen fährt die Linie 12 ab Parcheggio Egadi (06:20–23:10) über die Via Ilio zum Hafen.</p>
+                        <p><a href="https://www.atmtrapani.it/it/page/linea-2-terminal-piazzale-papa-giovanni-xxiii" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-brand-navy hover:text-brand-gold underline underline-offset-2">Aktuelle Fahrpläne bei ATM Trapani ansehen <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a></p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
-                        <span class="font-bold text-brand-navy">Alexandra (Frankreich)</span>
-                        <span class="text-slate-500">Apartment Platani</span>
+                </details>
+
+                <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
+                        <span>Wo finde ich aktuelle Fahrpläne und Preise der Seilbahn nach Erice?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4 space-y-2">
+                        <p>Fahrpläne und Ticketpreise der Seilbahn variieren je nach Saison und Wetterlage. Prüfen Sie vor der Auffahrt immer die offizielle Seite.</p>
+                        <p><a href="https://www.funiviaerice.it/it/page/orari" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-brand-navy hover:text-brand-gold underline underline-offset-2">Offizielle Fahrpläne & Preise der Seilbahn ansehen <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a></p>
                     </div>
-                </article>
+                </details>
             </div>
         </div>
     </section>
@@ -524,28 +618,22 @@
                                 <div class="text-xs font-semibold uppercase tracking-wider text-brand-gold">Adresse</div>
                                 <div class="font-semibold text-brand-navy text-sm mt-0.5">EriceIn Appartamenti</div>
                                 <div class="text-slate-600 text-sm">Via Alcantara, 28</div>
-                                <div class="text-slate-600 text-sm">91016 ERICE Casa Santa (TP)</div>
+                                <div class="text-slate-600 text-sm">91016 ERICE Casa Santa (TP), Italien</div>
                             </div>
                         </div>
                         <hr class="border-slate-100">
                         <div class="flex items-center justify-between gap-3">
-                            <div>
-                                <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Anna</div>
-                                <a href="tel:+393204986529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm transition-colors">(+39) 320.4986529</a>
-                            </div>
+                            <div><div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Anna</div><a href="tel:+393204986529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm">(+39) 320.4986529</a></div>
                             <div class="flex gap-2">
-                                <a href="tel:+393204986529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center transition-colors"><i class="fa-solid fa-phone text-xs"></i></a>
-                                <a href="https://wa.me/393204986529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center transition-colors"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+                                <a href="tel:+393204986529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center"><i class="fa-solid fa-phone text-xs"></i></a>
+                                <a href="https://wa.me/393204986529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center"><i class="fa-brands fa-whatsapp text-sm"></i></a>
                             </div>
                         </div>
                         <div class="flex items-center justify-between gap-3">
-                            <div>
-                                <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Salvatore</div>
-                                <a href="tel:+393207062529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm transition-colors">(+39) 320.7062529</a>
-                            </div>
+                            <div><div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Salvatore</div><a href="tel:+393207062529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm">(+39) 320.7062529</a></div>
                             <div class="flex gap-2">
-                                <a href="tel:+393207062529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center transition-colors"><i class="fa-solid fa-phone text-xs"></i></a>
-                                <a href="https://wa.me/393207062529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center transition-colors"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+                                <a href="tel:+393207062529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center"><i class="fa-solid fa-phone text-xs"></i></a>
+                                <a href="https://wa.me/393207062529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center"><i class="fa-brands fa-whatsapp text-sm"></i></a>
                             </div>
                         </div>
                         <hr class="border-slate-100">
@@ -556,29 +644,17 @@
                 <div class="lg:col-span-3 bg-white rounded-3xl p-6 sm:p-10 shadow-lg border border-slate-200/70">
                     <form id="contact-form" class="space-y-5">
                         <div class="grid sm:grid-cols-2 gap-5">
-                            <div>
-                                <label for="f-name" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Vor- und Nachname</label>
-                                <input id="f-name" type="text" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm transition-all">
-                            </div>
-                            <div>
-                                <label for="f-email" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">E-Mail</label>
-                                <input id="f-email" type="email" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm transition-all">
-                            </div>
+                            <div><label for="f-name" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Vor- und Nachname</label><input id="f-name" type="text" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm"></div>
+                            <div><label for="f-email" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">E-Mail</label><input id="f-email" type="email" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm"></div>
                         </div>
                         <div class="grid sm:grid-cols-2 gap-5">
-                            <div>
-                                <label for="f-checkin" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Check-in</label>
-                                <input id="f-checkin" type="date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm transition-all">
-                            </div>
-                            <div>
-                                <label for="f-checkout" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Check-out</label>
-                                <input id="f-checkout" type="date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm transition-all">
-                            </div>
+                            <div><label for="f-checkin" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Check-in</label><input id="f-checkin" type="date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm"></div>
+                            <div><label for="f-checkout" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Check-out</label><input id="f-checkout" type="date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm"></div>
                         </div>
                         <div class="grid sm:grid-cols-2 gap-5">
                             <div>
                                 <label for="f-apartment" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Apartment</label>
-                                <select id="f-apartment" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm bg-white transition-all">
+                                <select id="f-apartment" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm bg-white">
                                     <option value="platani">Apartment Platani (1–5 Pers.)</option>
                                     <option value="pergusa">Apartment Pergusa (1–5 Pers.)</option>
                                     <option value="both">Beide Apartments</option>
@@ -586,29 +662,20 @@
                             </div>
                             <div>
                                 <label for="f-guests" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Anzahl Gäste</label>
-                                <select id="f-guests" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm bg-white transition-all">
-                                    <option value="1">1</option>
-                                    <option value="2" selected>2</option>
-                                    <option value="3">3</option>
-                                    <option value="4">4</option>
-                                    <option value="5">5</option>
+                                <select id="f-guests" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm bg-white">
+                                    <option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option>
                                 </select>
                             </div>
                         </div>
-                        <div>
-                            <label for="f-message" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Nachricht / Besondere Wünsche</label>
-                            <textarea id="f-message" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm transition-all resize-none"></textarea>
-                        </div>
+                        <div><label for="f-message" class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1.5">Nachricht / Besondere Wünsche</label><textarea id="f-message" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy outline-none text-sm resize-none"></textarea></div>
                         <div class="pt-2">
-                            <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-md transition-all inline-flex items-center justify-center gap-2.5">
-                                <i class="fa-brands fa-whatsapp text-xl"></i>
-                                <span>Anfrage per WhatsApp senden</span>
+                            <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-md inline-flex items-center justify-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i><span>Anfrage per WhatsApp senden</span>
                             </button>
                         </div>
                     </form>
                     <div id="form-success" class="hidden mt-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm text-center font-medium">
-                        <i class="fa-solid fa-circle-check mr-2"></i>
-                        <span>WhatsApp wird mit Ihren Anfragedaten geöffnet...</span>
+                        <i class="fa-solid fa-circle-check mr-2"></i><span>WhatsApp wird mit Ihren Anfragedaten geöffnet...</span>
                     </div>
                 </div>
             </div>
@@ -621,7 +688,7 @@
             <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-10 border-b border-white/10">
                 <div class="text-center md:text-left">
                     <div class="inline-block bg-white rounded-xl px-4 py-2 mb-4">
-                        <img src="../images/logo-completo.jpg" alt="EriceIn Appartamenti" class="h-14 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/220x60/FFFFFF/0F3D6E?text=EriceIn+Appartamenti';">
+                        <img src="../images/logo-completo.jpg" alt="EriceIn Appartamenti" class="h-14 w-auto object-contain">
                     </div>
                     <p class="text-sm text-slate-300 max-w-md">EriceIn Appartamenti — Apartments Platani und Pergusa (1–5 Pers.) mit Patio, 800m zum Meer.</p>
                 </div>
@@ -631,20 +698,18 @@
                     <p class="text-xs text-brand-gold-light font-mono pt-1">CIN: IT081008C2DJACVO3G - IT081008C2M3QU2WF9</p>
                 </div>
             </div>
-            <div class="pt-6 text-center text-xs text-slate-400">
-                © <span id="current-year"></span> EriceIn Appartamenti. Alle Rechte vorbehalten.
-            </div>
+            <div class="pt-6 text-center text-xs text-slate-400">© <span id="current-year"></span> EriceIn Appartamenti. Alle Rechte vorbehalten.</div>
         </div>
     </footer>
 
-    <!-- ==================== MODAL ==================== -->
+    <!-- ==================== APARTMENT MODAL ==================== -->
     <div id="apt-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
         <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative">
-            <button type="button" onclick="closeModal()" aria-label="Schließen" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-brand-navy hover:text-white text-slate-800 shadow-md flex items-center justify-center transition-colors"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <button type="button" onclick="closeModal()" aria-label="Schließen" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-brand-navy hover:text-white text-slate-800 shadow-md flex items-center justify-center"><i class="fa-solid fa-xmark text-lg"></i></button>
             <div class="relative bg-slate-900 h-72 sm:h-96 overflow-hidden rounded-t-3xl">
-                <img id="modal-main-img" src="" alt="" class="w-full h-full object-cover transition-opacity duration-300">
-                <button type="button" onclick="changeModalPhoto(-1)" aria-label="Vorheriges Foto" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors"><i class="fa-solid fa-chevron-left"></i></button>
-                <button type="button" onclick="changeModalPhoto(1)" aria-label="Nächstes Foto" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors"><i class="fa-solid fa-chevron-right"></i></button>
+                <img id="modal-main-img" src="" alt="" class="w-full h-full object-cover">
+                <button type="button" onclick="changeModalPhoto(-1)" aria-label="Vorheriges Foto" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-left"></i></button>
+                <button type="button" onclick="changeModalPhoto(1)" aria-label="Nächstes Foto" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-right"></i></button>
                 <div id="modal-counter" class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-black/60 text-white text-xs font-semibold">1 / 5</div>
             </div>
             <div id="modal-thumbs" class="grid grid-cols-5 gap-2 p-4 bg-slate-50 border-b border-slate-200"></div>
@@ -658,8 +723,8 @@
                 </div>
                 <p id="modal-desc" class="text-slate-600 leading-relaxed text-sm sm:text-base mb-6"></p>
                 <div class="flex flex-wrap gap-3 pt-2">
-                    <button type="button" onclick="selectApartmentForBooking()" class="px-7 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-sm transition-all inline-flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i><span>Verfügbarkeit anfragen</span></button>
-                    <button type="button" onclick="closeModal()" class="px-6 py-3 rounded-full border border-slate-300 hover:bg-slate-100 text-slate-700 font-semibold text-sm transition-all">Schließen</button>
+                    <button type="button" onclick="selectApartmentForBooking()" class="px-7 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm inline-flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i><span>Verfügbarkeit anfragen</span></button>
+                    <button type="button" onclick="closeModal()" class="px-6 py-3 rounded-full border border-slate-300 hover:bg-slate-100 text-slate-700 font-semibold text-sm">Schließen</button>
                 </div>
             </div>
         </div>
@@ -667,8 +732,17 @@
 
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
-        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        const checkinInput = document.getElementById('f-checkin');
+        const checkoutInput = document.getElementById('f-checkout');
+        checkinInput.addEventListener('change', () => {
+            checkoutInput.min = checkinInput.value;
+            if (checkoutInput.value && checkoutInput.value < checkinInput.value) checkoutInput.value = '';
         });
 
         const apartments = [
@@ -698,19 +772,16 @@
             const grid = document.getElementById('apartments-grid');
             grid.innerHTML = apartments.map(apt => {
                 const idx = cardSlideIndex[apt.id] || 0;
-                const imgSrc = apt.photos[idx];
-                const fallback = `https://placehold.co/800x550/0F3D6E/B08D57?text=${encodeURIComponent(apt.name + ' - Foto ' + (idx + 1))}`;
-                const thumbsHtml = apt.photos.map((src, i) => {
-                    const activeClass = i === idx ? 'ring-2 ring-brand-gold opacity-100' : 'opacity-65 hover:opacity-100';
-                    const fbThumb = `https://placehold.co/200x140/0F3D6E/B08D57?text=${i + 1}`;
-                    return `<button type="button" onclick="setCardPhoto('${apt.id}', ${i})" id="card-thumb-${apt.id}-${i}" class="rounded-lg overflow-hidden h-14 sm:h-16 transition-all ${activeClass}"><img src="${src}" alt="Vorschaubild ${apt.name} ${i + 1}" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='${fbThumb}';"></button>`;
-                }).join('');
+                const thumbsHtml = apt.photos.map((src, i) => `
+                    <button type="button" onclick="setCardPhoto('${apt.id}', ${i})" id="card-thumb-${apt.id}-${i}" class="rounded-lg overflow-hidden h-14 sm:h-16 transition-all ${i === idx ? 'ring-2 ring-brand-gold opacity-100' : 'opacity-65 hover:opacity-100'}">
+                        <img src="${src}" alt="Vorschaubild ${apt.name} ${i + 1}" class="w-full h-full object-cover">
+                    </button>`).join('');
                 return `
                     <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col">
                         <div class="relative h-72 bg-slate-900 overflow-hidden group">
-                            <img id="card-img-${apt.id}" src="${imgSrc}" alt="${apt.name} - Foto ${idx + 1}" loading="lazy" decoding="async" class="w-full h-full object-cover cursor-pointer transition-transform duration-500 group-hover:scale-105" onclick="openModal('${apt.id}')" onerror="this.onerror=null; this.src='${fallback}';">
-                            <button type="button" onclick="changeCardPhoto('${apt.id}', -1)" aria-label="Vorheriges" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors"><i class="fa-solid fa-chevron-left text-xs"></i></button>
-                            <button type="button" onclick="changeCardPhoto('${apt.id}', 1)" aria-label="Nächstes" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+                            <img id="card-img-${apt.id}" src="${apt.photos[idx]}" alt="${apt.name} - Foto ${idx + 1}" loading="lazy" decoding="async" class="w-full h-full object-cover cursor-pointer transition-transform duration-500 group-hover:scale-105" onclick="openModal('${apt.id}')">
+                            <button type="button" onclick="changeCardPhoto('${apt.id}', -1)" aria-label="Vorheriges" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                            <button type="button" onclick="changeCardPhoto('${apt.id}', 1)" aria-label="Nächstes" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-right text-xs"></i></button>
                             <span id="card-counter-${apt.id}" class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-black/65 text-white text-xs font-semibold">${idx + 1} / ${apt.photos.length}</span>
                         </div>
                         <div class="grid grid-cols-5 gap-2 p-3 bg-slate-50 border-b border-slate-200">${thumbsHtml}</div>
@@ -722,8 +793,8 @@
                             <p class="text-xs font-semibold text-brand-gold uppercase tracking-wider mb-3">${apt.meta}</p>
                             <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">${apt.desc}</p>
                             <div class="flex flex-wrap gap-3">
-                                <button type="button" onclick="openModal('${apt.id}')" class="flex-1 px-5 py-3 rounded-full bg-brand-navy hover:bg-brand-navy-dark text-white text-sm font-semibold transition-all">Fotos & Details ansehen</button>
-                                <a href="#contatti" onclick="document.getElementById('f-apartment').value='${apt.id}'" class="px-6 py-3 rounded-full border border-brand-gold text-brand-navy hover:bg-brand-gold hover:text-white text-sm font-semibold transition-all">Buchen</a>
+                                <button type="button" onclick="openModal('${apt.id}')" class="flex-1 px-5 py-3 rounded-full bg-brand-navy hover:bg-brand-navy-dark text-white text-sm font-semibold">Fotos & Details ansehen</button>
+                                <a href="#contatti" onclick="document.getElementById('f-apartment').value='${apt.id}'" class="px-6 py-3 rounded-full border border-brand-gold text-brand-navy hover:bg-brand-gold hover:text-white text-sm font-semibold">Buchen</a>
                             </div>
                         </div>
                     </article>`;
@@ -734,74 +805,44 @@
             const apt = apartments.find(a => a.id === aptId);
             if (!apt) return;
             cardSlideIndex[aptId] = idx;
-            const imgEl = document.getElementById(`card-img-${aptId}`);
-            const counterEl = document.getElementById(`card-counter-${aptId}`);
-            if (imgEl) {
-                imgEl.src = apt.photos[idx];
-                imgEl.onerror = function() { this.onerror = null; this.src = `https://placehold.co/800x550/0F3D6E/B08D57?text=${encodeURIComponent(apt.name + ' - Foto ' + (idx + 1))}`; };
-            }
-            if (counterEl) counterEl.textContent = `${idx + 1} / ${apt.photos.length}`;
+            document.getElementById(`card-img-${aptId}`).src = apt.photos[idx];
+            document.getElementById(`card-counter-${aptId}`).textContent = `${idx + 1} / ${apt.photos.length}`;
             apt.photos.forEach((_, i) => {
-                const thumbBtn = document.getElementById(`card-thumb-${aptId}-${i}`);
-                if (!thumbBtn) return;
-                thumbBtn.classList.toggle('ring-2', i === idx);
-                thumbBtn.classList.toggle('ring-brand-gold', i === idx);
-                thumbBtn.classList.toggle('opacity-100', i === idx);
-                thumbBtn.classList.toggle('opacity-65', i !== idx);
+                const btn = document.getElementById(`card-thumb-${aptId}-${i}`);
+                btn.classList.toggle('ring-2', i === idx);
+                btn.classList.toggle('ring-brand-gold', i === idx);
+                btn.classList.toggle('opacity-100', i === idx);
+                btn.classList.toggle('opacity-65', i !== idx);
             });
         }
-
         function changeCardPhoto(aptId, dir) {
             const apt = apartments.find(a => a.id === aptId);
-            if (!apt) return;
             setCardPhoto(aptId, (cardSlideIndex[aptId] + dir + apt.photos.length) % apt.photos.length);
         }
-
         function openModal(aptId) {
-            const apt = apartments.find(a => a.id === aptId);
-            if (!apt) return;
-            activeModalApt = apt;
+            activeModalApt = apartments.find(a => a.id === aptId);
             modalPhotoIndex = cardSlideIndex[aptId] || 0;
-            document.getElementById('modal-title').textContent = apt.name;
-            document.getElementById('modal-meta').textContent = apt.meta;
-            document.getElementById('modal-cin').textContent = `CIN: ${apt.cin}`;
-            document.getElementById('modal-desc').textContent = apt.desc;
+            document.getElementById('modal-title').textContent = activeModalApt.name;
+            document.getElementById('modal-meta').textContent = activeModalApt.meta;
+            document.getElementById('modal-cin').textContent = `CIN: ${activeModalApt.cin}`;
+            document.getElementById('modal-desc').textContent = activeModalApt.desc;
             updateModalGallery();
             const modal = document.getElementById('apt-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
+            modal.classList.remove('hidden'); modal.classList.add('flex');
             document.body.style.overflow = 'hidden';
         }
-
         function updateModalGallery() {
-            if (!activeModalApt) return;
-            const mainImg = document.getElementById('modal-main-img');
-            mainImg.src = activeModalApt.photos[modalPhotoIndex];
-            mainImg.onerror = function() { this.onerror = null; this.src = `https://placehold.co/1000x650/0F3D6E/B08D57?text=${encodeURIComponent(activeModalApt.name + ' - Foto ' + (modalPhotoIndex + 1))}`; };
+            document.getElementById('modal-main-img').src = activeModalApt.photos[modalPhotoIndex];
             document.getElementById('modal-counter').textContent = `${modalPhotoIndex + 1} / ${activeModalApt.photos.length}`;
-            document.getElementById('modal-thumbs').innerHTML = activeModalApt.photos.map((src, i) => {
-                const activeClass = i === modalPhotoIndex ? 'ring-2 ring-brand-gold opacity-100' : 'opacity-60 hover:opacity-100';
-                return `<button type="button" onclick="setModalPhoto(${i})" class="rounded-lg overflow-hidden h-14 sm:h-16 transition-all ${activeClass}"><img src="${src}" alt="Vorschaubild ${i + 1}" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/200x140/0F3D6E/B08D57?text=${i + 1}';"></button>`;
-            }).join('');
+            document.getElementById('modal-thumbs').innerHTML = activeModalApt.photos.map((src, i) => `
+                <button type="button" onclick="setModalPhoto(${i})" class="rounded-lg overflow-hidden h-14 sm:h-16 ${i === modalPhotoIndex ? 'ring-2 ring-brand-gold opacity-100' : 'opacity-60 hover:opacity-100'}">
+                    <img src="${src}" alt="Vorschaubild ${i + 1}" class="w-full h-full object-cover">
+                </button>`).join('');
         }
-
-        function changeModalPhoto(dir) {
-            if (!activeModalApt) return;
-            modalPhotoIndex = (modalPhotoIndex + dir + activeModalApt.photos.length) % activeModalApt.photos.length;
-            updateModalGallery();
-        }
+        function changeModalPhoto(dir) { modalPhotoIndex = (modalPhotoIndex + dir + activeModalApt.photos.length) % activeModalApt.photos.length; updateModalGallery(); }
         function setModalPhoto(idx) { modalPhotoIndex = idx; updateModalGallery(); }
-        function closeModal() {
-            const modal = document.getElementById('apt-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.style.overflow = '';
-        }
-        function selectApartmentForBooking() {
-            if (activeModalApt) document.getElementById('f-apartment').value = activeModalApt.id;
-            closeModal();
-            document.getElementById('contatti').scrollIntoView({ behavior: 'smooth' });
-        }
+        function closeModal() { const modal = document.getElementById('apt-modal'); modal.classList.add('hidden'); modal.classList.remove('flex'); document.body.style.overflow = ''; }
+        function selectApartmentForBooking() { document.getElementById('f-apartment').value = activeModalApt.id; closeModal(); document.getElementById('contatti').scrollIntoView({ behavior: 'smooth' }); }
 
         document.getElementById('contact-form').addEventListener('submit', function(e) {
             e.preventDefault();
@@ -813,10 +854,12 @@
             const apartment = aptSelect.options[aptSelect.selectedIndex].text;
             const guests = document.getElementById('f-guests').value;
             const message = document.getElementById('f-message').value.trim();
+
             const textLines = [`Verfügbarkeitsanfrage - EriceIn Appartamenti`, ``, `Name: ${name}`, `E-Mail: ${email}`, `Apartment: ${apartment}`, `Gäste: ${guests}`, `Check-in: ${checkin}`, `Check-out: ${checkout}`];
             if (message) textLines.push(`Nachricht: ${message}`);
-            window.open(`https://wa.me/393207062529?text=${encodeURIComponent(textLines.join('\n'))}`, '_blank', 'noopener,noreferrer');
+
             document.getElementById('form-success').classList.remove('hidden');
+            window.open(`https://wa.me/393207062529?text=${encodeURIComponent(textLines.join('\n'))}`, '_blank', 'noopener,noreferrer');
             this.reset();
         });
 
