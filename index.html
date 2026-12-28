@@ -1817,23 +1817,10 @@
             this.reset();
         });
 
-        // Initialize: 1) ?lang= nell'URL  2) lingua salvata  3) lingua del browser
-        (function initLanguage() {
-            const params = new URLSearchParams(window.location.search);
-            const urlLang = params.get('lang');
-            const savedLang = localStorage.getItem('ericein_lang');
-            const browserLang = (navigator.language || navigator.userLanguage || 'it').slice(0, 2).toLowerCase();
+       // Mostra sempre la pagina in italiano (le altre lingue sono nelle cartelle /en/, /fr/, ecc.)
+        localStorage.removeItem('ericein_lang');
+        renderApartments();
 
-            if (urlLang && translations[urlLang]) {
-                setLanguage(urlLang);
-            } else if (savedLang && translations[savedLang]) {
-                setLanguage(savedLang);
-            } else if (translations[browserLang]) {
-                setLanguage(browserLang);
-            } else {
-                renderApartments();
-            }
-        })();
     </script>
 </body>
 </html>
