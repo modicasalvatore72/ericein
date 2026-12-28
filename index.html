@@ -18,12 +18,12 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.ericein.it/">
 
-    <!-- Hreflang per multilingua tramite parametro URL -->
+   <!-- Hreflang per multilingua (cartelle statiche) -->
     <link rel="alternate" hreflang="it" href="https://www.ericein.it/">
-    <link rel="alternate" hreflang="en" href="https://www.ericein.it/?lang=en">
-    <link rel="alternate" hreflang="fr" href="https://www.ericein.it/?lang=fr">
-    <link rel="alternate" hreflang="de" href="https://www.ericein.it/?lang=de">
-    <link rel="alternate" hreflang="pl" href="https://www.ericein.it/?lang=pl">
+    <link rel="alternate" hreflang="en" href="https://www.ericein.it/en/">
+    <link rel="alternate" hreflang="fr" href="https://www.ericein.it/fr/">
+    <link rel="alternate" hreflang="de" href="https://www.ericein.it/de/">
+    <link rel="alternate" hreflang="pl" href="https://www.ericein.it/pl/">
     <link rel="alternate" hreflang="x-default" href="https://www.ericein.it/">
 
     <!-- Open Graph / Social Sharing -->
@@ -226,12 +226,13 @@
             </nav>
 
             <div class="flex items-center gap-3">
-                <div class="flex items-center bg-slate-100 p-1 rounded-full border border-slate-200 text-xs font-semibold">
-                    <button type="button" onclick="setLanguage('it')" data-lang-btn="it" class="lang-btn px-2 py-1 rounded-full transition-all bg-brand-navy text-white">IT</button>
-                    <button type="button" onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">EN</button>
-                    <button type="button" onclick="setLanguage('fr')" data-lang-btn="fr" class="lang-btn px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">FR</button>
-                    <button type="button" onclick="setLanguage('de')" data-lang-btn="de" class="lang-btn px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">DE</button>
-                    <button type="button" onclick="setLanguage('pl')" data-lang-btn="pl" class="lang-btn px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">PL</button>
+                
+		<div class="flex items-center bg-slate-100 p-1 rounded-full border border-slate-200 text-xs font-semibold">
+            <a href="./" class="px-2 py-1 rounded-full transition-all bg-brand-navy text-white">IT</a>
+            <a href="en/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">EN</a>
+            <a href="fr/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">FR</a>
+            <a href="de/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">DE</a>
+            <a href="pl/" class="px-2 py-1 rounded-full transition-all text-slate-600 hover:text-brand-navy">PL</a>
                 </div>
 
                 <a href="#contatti" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-navy hover:bg-brand-navy-dark text-white text-sm font-semibold shadow-sm transition-all">
