@@ -1,7 +1,71 @@
 <!DOCTYPE html>
 <html lang="it" class="scroll-smooth">
 <head>
-<!-- Structured Data FAQPage (Schema.org) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="images/logo-icona.jpg">
+
+    <!-- Preload Immagine Hero (migliora LCP su smartphone) -->
+    <link rel="preload" as="image" href="images/hero-erice.jpg">
+
+    <!-- Primary SEO Meta Tags -->
+    <title>EriceIn Appartamenti | Platani e Pergusa a Erice Casa Santa (800m dal mare)</title>
+    <meta name="description" content="Prenota gli appartamenti Platani e Pergusa a Erice Casa Santa (Via Alcantara, 28), a 800 metri dal mare. Ospitalità da 1 a 5 persone con patio in comune attrezzato e parcheggio gratuito. CIN: IT081008C2DJACVO3G - IT081008C2M3QU2WF9.">
+    <meta name="keywords" content="EriceIn Appartamenti, appartamenti Erice Casa Santa, casa vacanze Erice 800m dal mare, appartamento Platani, appartamento Pergusa, affitti brevi Trapani Erice">
+    <meta name="author" content="EriceIn Appartamenti">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.ericein.it/">
+
+    <!-- Hreflang per multilingua tramite parametro URL -->
+    <link rel="alternate" hreflang="it" href="https://www.ericein.it/">
+    <link rel="alternate" hreflang="en" href="https://www.ericein.it/?lang=en">
+    <link rel="alternate" hreflang="fr" href="https://www.ericein.it/?lang=fr">
+    <link rel="alternate" hreflang="de" href="https://www.ericein.it/?lang=de">
+    <link rel="alternate" hreflang="pl" href="https://www.ericein.it/?lang=pl">
+    <link rel="alternate" hreflang="x-default" href="https://www.ericein.it/">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="EriceIn Appartamenti | Vacanze a Erice Casa Santa">
+    <meta property="og:description" content="Appartamenti Platani e Pergusa (1–5 persone) a 800m dal mare con patio in comune e parcheggio gratuito. Prenota direttamente senza commissioni.">
+    <meta property="og:url" content="https://www.ericein.it/">
+    <meta property="og:image" content="https://www.ericein.it/images/hero-erice.jpg">
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0F3D6E',
+                            'navy-dark': '#0A294B',
+                            gold: '#B08D57',
+                            'gold-light': '#C9A875',
+                            sand: '#F8F6F2'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data FAQPage (Schema.org) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -49,83 +113,44 @@
         },
         {
           "@type": "Question",
-          "name": "Come funzionano check-in, check-out e prenotazione diretta?",
+          "name": "Come funzionano check-in, check-out, tassa di soggiorno e prenotazione diretta?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Scrivici direttamente su WhatsApp a Salvatore (320 7062529) o Anna (320 4986529) oppure compila il modulo in pagina: concordiamo volentieri gli orari di arrivo e ti inviamo la migliore offerta senza commissioni."
+            "text": "Il check-in è dalle 14:00 alle 18:30 e il check-out entro le 10:00 (orari diversi da concordare). La tassa di soggiorno è di 1€ a persona a notte. Scrivici direttamente su WhatsApp a Salvatore (320 7062529) o Anna (320 4986529) oppure compila il modulo in pagina per la migliore offerta senza commissioni."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come andare al centro di Trapani?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bastano pochi minuti di auto: puoi parcheggiare comodamente dentro Piazza Vittorio Emanuele e poi proseguire a piedi verso il centro storico. Comodissimo anche per il prezzo: dentro Piazza Vittorio le strisce blu costano meno."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come andare alle Isole Egadi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vai in auto fino al parcheggio gratuito di Piazzale Ilio e prendi la navetta gratuita Linea 2 (feriali / servizio urbano) oppure Linea 12 nei giorni festivi con capolinea al Parcheggio Egadi (via dei Grandi Eventi)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dove posso vedere orari e prezzi aggiornati della Funivia di Erice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Orari e tariffe della funivia cambiano in base alla stagione e alle condizioni meteo. Per evitare sorprese, consulta sempre la pagina ufficiale https://www.funiviaerice.it/it/page/orari prima di salire."
           }
         }
       ]
     }
     </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="images/logo-icona.jpg">
 
-    <!-- Preload Immagine Hero (migliora LCP su smartphone) -->
-    <link rel="preload" as="image" href="images/hero-erice.jpg">
-
-    <!-- Primary SEO Meta Tags -->
-    <title>EriceIn Appartamenti | Platani e Pergusa a Erice Casa Santa (800m dal mare)</title>
-    <meta name="description" content="Prenota gli appartamenti Platani e Pergusa a Erice Casa Santa (Via Alcantara, 28), a 800 metri dal mare. Ospitalità da 1 a 5 persone con patio in comune attrezzato e parcheggio gratuito. CIN: IT081008C2DJACVO3G - IT081008C2M3QU2WF9.">
-    <meta name="keywords" content="EriceIn Appartamenti, appartamenti Erice Casa Santa, casa vacanze Erice 800m dal mare, appartamento Platani, appartamento Pergusa, affitti brevi Trapani Erice">
-    <meta name="author" content="EriceIn Appartamenti">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.ericein.it/">
-
-    <!-- Hreflang per pagine statiche separate (multilingua indicizzabile) -->
-    <link rel="alternate" hreflang="it" href="https://www.ericein.it/">
-    <link rel="alternate" hreflang="en" href="https://www.ericein.it/en/">
-    <link rel="alternate" hreflang="fr" href="https://www.ericein.it/fr/">
-    <link rel="alternate" hreflang="de" href="https://www.ericein.it/de/">
-    <link rel="alternate" hreflang="pl" href="https://www.ericein.it/pl/">
-    <link rel="alternate" hreflang="x-default" href="https://www.ericein.it/">
-
-    <!-- Open Graph / Social Sharing -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="EriceIn Appartamenti | Vacanze a Erice Casa Santa">
-    <meta property="og:description" content="Appartamenti Platani e Pergusa (1–5 persone) a 800m dal mare con patio in comune e parcheggio gratuito. Prenota direttamente senza commissioni.">
-    <meta property="og:url" content="https://www.ericein.it/">
-    <meta property="og:image" content="https://www.ericein.it/images/hero-erice.jpg">
-
-    <!-- Google Fonts: Playfair Display & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Tailwind CSS -->
-    <!-- Nota produzione: quando possibile, compila Tailwind in css/style.css e sostituisci questo script -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            navy: '#0F3D6E',
-                            'navy-dark': '#0A294B',
-                            gold: '#B08D57',
-                            'gold-light': '#C9A875',
-                            sand: '#F8F6F2'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif']
-                    }
-                }
-            }
-        }
-    </script>
-
-    <!-- Structured Data JSON-LD (Schema.org) -->
+    <!-- Structured Data JSON-LD LodgingBusiness (Schema.org) -->
     <script type="application/ld+json">
-    {      "@context": "https://schema.org",
+    {
+      "@context": "https://schema.org",
       "@type": "LodgingBusiness",
       "name": "EriceIn Appartamenti",
       "description": "Due appartamenti vacanza (Platani e Pergusa) da 1 a 5 persone a Erice Casa Santa, a 800 metri dal mare, con patio in comune attrezzato e parcheggio gratuito davanti alla struttura.",
@@ -141,6 +166,8 @@
         "postalCode": "91016",
         "addressCountry": "IT"
       },
+      "checkinTime": "14:00",
+      "checkoutTime": "10:00",
       "amenityFeature": [
         { "@type": "LocationFeatureSpecification", "name": "Patio in comune attrezzato", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "800m dal mare", "value": true },
@@ -177,7 +204,6 @@
     <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
             
-            <!-- Brand Logo (Icona senza scritta) -->
             <a href="#home" class="flex items-center gap-3 shrink-0 group">
                 <img src="images/logo-icona.jpg" 
                      alt="Icona EriceIn Appartamenti" 
@@ -189,7 +215,6 @@
                 </div>
             </a>
 
-            <!-- Desktop Navigation -->
             <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-slate-700">
                 <a href="#posizione" class="hover:text-brand-navy transition-colors" data-i18n="nav_about">La Posizione</a>
                 <a href="#appartamenti" class="hover:text-brand-navy transition-colors" data-i18n="nav_apartments">Appartamenti</a>
@@ -200,7 +225,6 @@
                 <a href="#contatti" class="hover:text-brand-navy transition-colors" data-i18n="nav_contact">Contatti</a>
             </nav>
 
-            <!-- Language Switcher & CTA -->
             <div class="flex items-center gap-3">
                 <div class="flex items-center bg-slate-100 p-1 rounded-full border border-slate-200 text-xs font-semibold">
                     <button type="button" onclick="setLanguage('it')" data-lang-btn="it" class="lang-btn px-2 py-1 rounded-full transition-all bg-brand-navy text-white">IT</button>
@@ -214,14 +238,12 @@
                     <span data-i18n="nav_book">Prenota</span>
                 </a>
 
-                <!-- Mobile Menu Toggle -->
                 <button type="button" id="mobile-menu-btn" aria-label="Menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
                     <i class="fa-solid fa-bars text-xl"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3 shadow-lg">
             <a href="#posizione" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy" data-i18n="nav_about">La Posizione</a>
             <a href="#appartamenti" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-navy" data-i18n="nav_apartments">Appartamenti</a>
@@ -235,8 +257,6 @@
 
     <!-- ==================== HERO SECTION ==================== -->
     <section id="home" class="relative pt-20 min-h-[85vh] flex items-center justify-center overflow-hidden bg-brand-navy">
-        <!-- Background Image -->
-        <!-- Background Image -->
         <img src="images/hero-erice.jpg" 
              alt="Vista di Erice Casa Santa vicino al mare" 
              width="1600" height="900"
@@ -245,7 +265,6 @@
              onerror="this.onerror=null; this.src='https://placehold.co/1600x900/0F3D6E/FFFFFF?text=EriceIn+Appartamenti+-+Erice+Casa+Santa';">
         <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/70 via-brand-navy/45 to-brand-navy-dark/85"></div>
 
-        <!-- Hero Content -->
         <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-white py-16">
             <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold uppercase tracking-widest mb-6">
                 <i class="fa-solid fa-umbrella-beach text-brand-gold-light"></i>
@@ -253,14 +272,13 @@
             </span>
 
             <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                <span data-i18n="hero_title">Il tuo relax tra il mare di Erice e il fascino del borgo</span>
+                <span data-i18n="hero_title">Appartamenti Vacanze a Erice Mare – Trapani</span>
             </h1>
 
             <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed mb-10" data-i18n="hero_subtitle">
                 Scopri i nostri due appartamenti, Platani e Pergusa, da 1 a 5 persone. Comfort, posizione strategica e un rilassante patio in comune attrezzato.
             </p>
 
-            <!-- Primary & Secondary CTAs -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#appartamenti" class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-gold hover:bg-brand-gold-light text-white font-semibold shadow-lg transition-all">
                     <span data-i18n="hero_cta_primary">Scopri gli Appartamenti</span>
@@ -270,7 +288,6 @@
                 </a>
             </div>
 
-            <!-- Direct WhatsApp Host Buttons (Salvatore & Anna) -->
             <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
                 <a href="https://wa.me/393207062529?text=Ciao%20Salvatore%2C%20vorrei%20informazioni%20sugli%20appartamenti%20EriceIn" 
                    target="_blank" 
@@ -295,7 +312,6 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
                 
-                <!-- Text & Full Logo -->
                 <div>
                     <img src="images/logo-completo.jpg" 
                          alt="Logo Completo EriceIn Appartamenti - Vacanze in Sicilia" 
@@ -334,7 +350,6 @@
                     </div>
                 </div>
 
-                <!-- Shared Patio Image Card -->
                 <div class="relative">
                     <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                         <img src="images/patio-comune.jpg" 
@@ -353,10 +368,9 @@
         </div>
     </section>
 
-    <!-- ==================== APARTMENTS SECTION (5 PHOTOS + MINIATURE) ==================== -->
+    <!-- ==================== APARTMENTS SECTION ==================== -->
     <section id="appartamenti" class="py-20 lg:py-28 bg-brand-sand border-y border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
             <div class="text-center max-w-2xl mx-auto mb-14">
                 <span class="text-brand-gold font-semibold uppercase tracking-widest text-xs" data-i18n="apt_eyebrow">I Nostri Alloggi</span>
                 <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-navy mt-2 mb-4" data-i18n="apt_title">Platani e Pergusa</h2>
@@ -364,13 +378,11 @@
                     Due appartamenti luminosi e curati nei dettagli, prenotabili da 1 a 5 persone. Scorri le 5 foto di ciascun alloggio o apri la scheda completa.
                 </p>
             </div>
-
-            <!-- Cards rendered dynamically via JS -->
             <div id="apartments-grid" class="grid md:grid-cols-2 gap-8 lg:gap-10"></div>
         </div>
     </section>
 
-    <!-- ==================== CONFORT & AMENITIES ==================== -->
+    <!-- ==================== COMFORT & AMENITIES ==================== -->
     <section id="patio" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12">
@@ -430,110 +442,65 @@
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                <!-- 1. Erice Vetta -->
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="images/erice-vetta.jpg"
-                             alt="Erice Vetta"
-                             loading="lazy" decoding="async"
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                             onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Erice+Vetta';">
-                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm">
-                            <i class="fa-solid fa-cable-car"></i>
-                        </div>
+                        <img src="images/erice-vetta.jpg" alt="Erice Vetta" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Erice+Vetta';">
+                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-cable-car"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-serif text-xl font-bold text-brand-navy mb-2" data-i18n="place_1_t">Erice Vetta</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_1_d">
-                            Borgo medievale arroccato raggiungibile con la Funivia Erice-Trapani, celebre per i suoi vicoli e le viste panoramiche mozzafiato.
-                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_1_d">Borgo medievale arroccato raggiungibile con la Funivia Erice-Trapani, celebre per i suoi vicoli e le viste panoramiche mozzafiato.</p>
                     </div>
                 </article>
 
-                <!-- 2. Isole Egadi -->
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="images/isole-egadi.jpg"
-                             alt="Isole Egadi"
-                             loading="lazy" decoding="async"
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                             onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Isole+Egadi';">
-                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm">
-                            <i class="fa-solid fa-ship"></i>
-                        </div>
+                        <img src="images/isole-egadi.jpg" alt="Isole Egadi" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Isole+Egadi';">
+                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-ship"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-serif text-xl font-bold text-brand-navy mb-2" data-i18n="place_2_t">Isole Egadi</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_2_d">
-                            Favignana, Levanzo e Marettimo, facilmente raggiungibili in aliscafo dal porto di Trapani per una giornata tra mare e calette.
-                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_2_d">Favignana, Levanzo e Marettimo, facilmente raggiungibili in aliscafo dal porto di Trapani per una giornata tra mare e calette.</p>
                     </div>
                 </article>
 
-                <!-- 3. San Vito Lo Capo -->
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="images/san-vito-lo-capo.jpg"
-                             alt="San Vito Lo Capo"
-                             loading="lazy" decoding="async"
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                             onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=San+Vito+Lo+Capo';">
-                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm">
-                            <i class="fa-solid fa-umbrella-beach"></i>
-                        </div>
+                        <img src="images/san-vito-lo-capo.jpg" alt="San Vito Lo Capo" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=San+Vito+Lo+Capo';">
+                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-umbrella-beach"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-serif text-xl font-bold text-brand-navy mb-2" data-i18n="place_3_t">San Vito Lo Capo</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_3_d">
-                            Famosa spiaggia di sabbia bianca e mare cristallino, a breve distanza dalla spettacolare Riserva Naturale dello Zingaro.
-                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_3_d">Famosa spiaggia di sabbia bianca e mare cristallino, a breve distanza dalla spettacolare Riserva Naturale dello Zingaro.</p>
                     </div>
                 </article>
 
-                <!-- 4. Segesta -->
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="images/segesta.jpg"
-                             alt="Segesta"
-                             loading="lazy" decoding="async"
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                             onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Segesta';">
-                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm">
-                            <i class="fa-solid fa-landmark"></i>
-                        </div>
+                        <img src="images/segesta.jpg" alt="Segesta" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/800x500/0F3D6E/B08D57?text=Segesta';">
+                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-landmark"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-serif text-xl font-bold text-brand-navy mb-2" data-i18n="place_4_t">Segesta</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_4_d">
-                            Parco Archeologico immerso nella natura con il maestoso Tempio Èlimo e l'antico Teatro panoramico.
-                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_4_d">Parco Archeologico immerso nella natura con il maestoso Tempio Èlimo e l'antico Teatro panoramico.</p>
                     </div>
                 </article>
 
-                <!-- 5. Saline di Trapani -->
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col group sm:col-span-2 lg:col-span-2">
                     <div class="relative h-52 overflow-hidden bg-brand-navy">
-                        <img src="images/saline-trapani.jpg"
-                             alt="Saline di Trapani"
-                             loading="lazy" decoding="async"
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                             onerror="this.onerror=null; this.src='https://placehold.co/1200x500/0F3D6E/B08D57?text=Saline+di+Trapani';">
-                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm">
-                            <i class="fa-solid fa-sun"></i>
-                        </div>
+                        <img src="images/saline-trapani.jpg" alt="Saline di Trapani" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/1200x500/0F3D6E/B08D57?text=Saline+di+Trapani';">
+                        <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 text-brand-navy flex items-center justify-center shadow-sm"><i class="fa-solid fa-sun"></i></div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-serif text-xl font-bold text-brand-navy mb-2" data-i18n="place_5_t">Saline di Trapani</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_5_d">
-                            Riserva Naturale Orientata Saline di Trapani e Paceco, celebre per i mulini a vento storici, le vasche rosa e i tramonti sul mare.
-                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1" data-i18n="place_5_d">Riserva Naturale Orientata Saline di Trapani e Paceco, celebre per i mulini a vento storici, le vasche rosa e i tramonti sul mare.</p>
                     </div>
                 </article>
             </div>
         </div>
     </section>
 
-    <!-- ==================== REVIEWS SECTION (BOOKING & AIRBNB) ==================== -->
+    <!-- ==================== REVIEWS SECTION ==================== -->
     <section id="recensioni" class="py-20 lg:py-28 bg-white border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
@@ -543,21 +510,16 @@
                     L'opinione di chi ha già soggiornato presso gli appartamenti Platani e Pergusa.
                 </p>
 
-                <!-- Badge Punteggi Booking & Airbnb -->
                 <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-                    <!-- Booking.com -->
                     <a href="https://www.booking.com/hotel/it/ericemareappartamenti.it.html" target="_blank" rel="noopener noreferrer"
                        class="flex items-center gap-3 px-5 py-3 rounded-2xl bg-brand-sand border border-slate-200/80 hover:border-brand-navy transition-all shadow-sm">
-                        <div class="w-10 h-10 rounded-xl bg-[#003580] text-white font-bold flex items-center justify-center text-sm">
-                            9,3
-                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-[#003580] text-white font-bold flex items-center justify-center text-sm">9,3</div>
                         <div class="text-left">
                             <div class="font-bold text-brand-navy text-sm leading-tight">Booking.com</div>
                             <div class="text-xs text-slate-500" data-i18n="rev_booking_label">Eccellente • 39 recensioni</div>
                         </div>
                     </a>
 
-                    <!-- Airbnb -->
                     <a href="https://www.airbnb.it/rooms/1217257777248097925" target="_blank" rel="noopener noreferrer"
                        class="flex items-center gap-3 px-5 py-3 rounded-2xl bg-brand-sand border border-slate-200/80 hover:border-brand-navy transition-all shadow-sm">
                         <div class="w-11 h-10 rounded-xl bg-[#FF5A5F] text-white font-bold flex items-center justify-center text-sm gap-0.5">
@@ -571,20 +533,14 @@
                 </div>
             </div>
 
-            <!-- Griglia Recensioni Reali (3 Booking + 3 Airbnb) -->
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                <!-- Booking 1: Simone -->
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                            </div>
+                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                             <span class="px-2.5 py-1 rounded-full bg-[#003580]/10 text-[#003580] text-[11px] font-bold">Booking.com</span>
                         </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
-                            "Tutto, Anna Maria gentilissima, posizione perfetta e comoda per tutto."
-                        </p>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Tutto, Anna Maria gentilissima, posizione perfetta e comoda per tutto."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
                         <span class="font-bold text-brand-navy">Simone (Italia)</span>
@@ -592,18 +548,13 @@
                     </div>
                 </article>
 
-                <!-- Airbnb 1: Lucia -->
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                            </div>
+                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                             <span class="px-2.5 py-1 rounded-full bg-[#FF5A5F]/10 text-[#FF5A5F] text-[11px] font-bold">Airbnb</span>
                         </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
-                            "Casa bella, completa, pulita e moderna. Siamo stati davvero bene."
-                        </p>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Casa bella, completa, pulita e moderna. Siamo stati davvero bene."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
                         <span class="font-bold text-brand-navy">Lucia</span>
@@ -611,18 +562,13 @@
                     </div>
                 </article>
 
-                <!-- Booking 2: Elena -->
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                            </div>
+                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                             <span class="px-2.5 py-1 rounded-full bg-[#003580]/10 text-[#003580] text-[11px] font-bold">Booking.com</span>
                         </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
-                            "La posizione, il parcheggio facile da trovare, la struttura che è praticamente nuova e dotata di tutto ciò che serve per un soggiorno."
-                        </p>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"La posizione, il parcheggio facile da trovare, la struttura che è praticamente nuova e dotata di tutto ciò che serve per un soggiorno."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
                         <span class="font-bold text-brand-navy">Elena (Italia)</span>
@@ -630,18 +576,13 @@
                     </div>
                 </article>
 
-                <!-- Airbnb 2: Daniele -->
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                            </div>
+                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                             <span class="px-2.5 py-1 rounded-full bg-[#FF5A5F]/10 text-[#FF5A5F] text-[11px] font-bold">Airbnb</span>
                         </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
-                            "Appartamento ampio e comodo, caffè offerto con macchinetta."
-                        </p>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Appartamento ampio e comodo, caffè offerto con macchinetta."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
                         <span class="font-bold text-brand-navy">Daniele</span>
@@ -649,18 +590,13 @@
                     </div>
                 </article>
 
-                <!-- Booking 3: Emanuele -->
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                            </div>
+                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                             <span class="px-2.5 py-1 rounded-full bg-[#003580]/10 text-[#003580] text-[11px] font-bold">Booking.com</span>
                         </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
-                            "Ottima accoglienza, pulizia e il necessario per la colazione durante il soggiorno."
-                        </p>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Ottima accoglienza, pulizia e il necessario per la colazione durante il soggiorno."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
                         <span class="font-bold text-brand-navy">Emanuele (Italia)</span>
@@ -668,18 +604,13 @@
                     </div>
                 </article>
 
-                <!-- Airbnb 3: Alexandra -->
                 <article class="bg-brand-sand rounded-3xl p-6 sm:p-8 border border-slate-200/70 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="flex text-brand-gold text-sm gap-1">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                            </div>
+                            <div class="flex text-brand-gold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                             <span class="px-2.5 py-1 rounded-full bg-[#FF5A5F]/10 text-[#FF5A5F] text-[11px] font-bold">Airbnb</span>
                         </div>
-                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
-                            "Appartement en rez de chaussé, fonctionnel, très propre, lit fait à notre arrivée... On peut facilement garer la voiture devant l'appartement dans la rue gratuitement."
-                        </p>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">"Appartement en rez de chaussé, fonctionnel, très propre, lit fait à notre arrivée... On peut facilement garer la voiture devant l'appartement dans la rue gratuitement."</p>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 text-xs">
                         <span class="font-bold text-brand-navy">Alexandra (Francia)</span>
@@ -702,7 +633,6 @@
             </div>
 
             <div class="space-y-4">
-                <!-- FAQ 1 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_1_q">Quanto dista la struttura dal mare e dalla funivia per Erice?</span>
@@ -713,7 +643,6 @@
                     </div>
                 </details>
 
-                <!-- FAQ 2 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_2_q">Il parcheggio è incluso e gratuito?</span>
@@ -724,7 +653,6 @@
                     </div>
                 </details>
 
-                <!-- FAQ 3 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_3_q">Qual è la capienza di Platani e Pergusa?</span>
@@ -735,7 +663,6 @@
                     </div>
                 </details>
 
-                <!-- FAQ 4 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_4_q">Il patio esterno è privato o in comune?</span>
@@ -746,7 +673,6 @@
                     </div>
                 </details>
 
-                <!-- FAQ 5 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_5_q">Quali servizi sono inclusi negli appartamenti?</span>
@@ -757,18 +683,16 @@
                     </div>
                 </details>
 
-                <!-- FAQ 6 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
-                        <span data-i18n="faq_6_q">Come funzionano check-in, check-out e prenotazione diretta?</span>
+                        <span data-i18n="faq_6_q">Come funzionano check-in, check-out, tassa di soggiorno e prenotazione diretta?</span>
                         <i class="fa-solid fa-chevron-down text-brand-gold text-xs shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
                     </summary>
                     <div class="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-200/50 pt-4" data-i18n="faq_6_a">
-                        Scrivici direttamente su WhatsApp a Salvatore (320 7062529) o Anna (320 4986529) oppure compila il modulo qui sotto: concordiamo volentieri gli orari di arrivo e ti inviamo la migliore offerta senza commissioni.
+                        Il check-in è dalle 14:00 alle 18:30 e il check-out entro le 10:00 (orari diversi da concordare). La tassa di soggiorno è di 1€ a persona a notte. Scrivici direttamente su WhatsApp a Salvatore (320 7062529) o Anna (320 4986529) oppure compila il modulo qui sotto per la migliore offerta senza commissioni.
                     </div>
                 </details>
 
-                <!-- FAQ 7 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_7_q">Come andare al centro di Trapani?</span>
@@ -779,7 +703,6 @@
                     </div>
                 </details>
 
-                <!-- FAQ 8 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_8_q">Come andare alle Isole Egadi?</span>
@@ -790,10 +713,7 @@
                             Vai in auto fino al parcheggio gratuito di Piazzale Ilio e prendi la navetta gratuita Linea 2 (feriali / servizio urbano): copre l'asse terminal – via Ilio – imbarco isole, con frequenze ravvicinate nelle fasce di punta (prime partenze dal terminal intorno alle 06:00–06:25 e prosecuzione fino a sera/notte a seconda del periodo). La domenica e nei festivi è attiva la Linea 12 con capolinea al Parcheggio Egadi (via dei Grandi Eventi), attiva 06:20–23:10 con transito su via Ilio e imbarco aliscafi.
                         </p>
                         <p>
-                            <a href="https://www.atmtrapani.it/it/page/linea-2-terminal-piazzale-papa-giovanni-xxiii"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="inline-flex items-center gap-1.5 font-semibold text-brand-navy hover:text-brand-gold underline underline-offset-2 transition-colors">
+                            <a href="https://www.atmtrapani.it/it/page/linea-2-terminal-piazzale-papa-giovanni-xxiii" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-brand-navy hover:text-brand-gold underline underline-offset-2 transition-colors">
                                 <span data-i18n="faq_8_link">Consulta gli orari aggiornati su ATM Trapani</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                             </a>
@@ -801,7 +721,6 @@
                     </div>
                 </details>
 
-                <!-- FAQ 9 -->
                 <details class="group bg-brand-sand rounded-2xl border border-slate-200/70 open:border-brand-gold/60 transition-colors">
                     <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-semibold text-brand-navy text-sm sm:text-base">
                         <span data-i18n="faq_9_q">Dove posso vedere orari e prezzi aggiornati della Funivia di Erice?</span>
@@ -812,10 +731,7 @@
                             Orari e tariffe della funivia cambiano in base alla stagione e alle condizioni meteo. Per evitare sorprese, consulta sempre la pagina ufficiale prima di salire.
                         </p>
                         <p>
-                            <a href="https://www.funiviaerice.it/it/page/orari"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="inline-flex items-center gap-1.5 font-semibold text-brand-navy hover:text-brand-gold underline underline-offset-2 transition-colors">
+                            <a href="https://www.funiviaerice.it/it/page/orari" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-brand-navy hover:text-brand-gold underline underline-offset-2 transition-colors">
                                 <span data-i18n="faq_9_link">Consulta orari e prezzi ufficiali della Funivia di Erice</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                             </a>
@@ -826,12 +742,11 @@
         </div>
     </section>
 
-    <!-- ==================== CONTACT SECTION (WHATSAPP -> SALVATORE) ==================== -->
+    <!-- ==================== CONTACT SECTION ==================== -->
     <section id="contatti" class="py-20 lg:py-28 bg-brand-sand border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-5 gap-10 lg:gap-12">
                 
-                <!-- Contact Info Column -->
                 <div class="lg:col-span-2 space-y-6">
                     <div>
                         <span class="text-brand-gold font-semibold uppercase tracking-widest text-xs" data-i18n="contact_eyebrow">Contatti Diretti</span>
@@ -842,7 +757,6 @@
                     </div>
 
                     <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/70 space-y-5">
-                        <!-- Address -->
                         <div class="flex items-start gap-4">
                             <div class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-location-dot"></i>
@@ -857,52 +771,36 @@
 
                         <hr class="border-slate-100">
 
-                        <!-- Anna -->
                         <div class="flex items-center justify-between gap-3">
                             <div>
                                 <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Anna</div>
-                                <a href="tel:+393204986529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm transition-colors">
-                                    (+39) 320.4986529
-                                </a>
+                                <a href="tel:+393204986529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm transition-colors">(+39) 320.4986529</a>
                             </div>
                             <div class="flex gap-2">
-                                <a href="tel:+393204986529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center transition-colors" title="Chiama Anna">
-                                    <i class="fa-solid fa-phone text-xs"></i>
-                                </a>
-                                <a href="https://wa.me/393204986529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center transition-colors" title="WhatsApp Anna">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                </a>
+                                <a href="tel:+393204986529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center transition-colors" title="Chiama Anna"><i class="fa-solid fa-phone text-xs"></i></a>
+                                <a href="https://wa.me/393204986529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center transition-colors" title="WhatsApp Anna"><i class="fa-brands fa-whatsapp text-sm"></i></a>
                             </div>
                         </div>
 
-                        <!-- Salvatore -->
                         <div class="flex items-center justify-between gap-3">
                             <div>
                                 <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Salvatore</div>
-                                <a href="tel:+393207062529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm transition-colors">
-                                    (+39) 320.7062529
-                                </a>
+                                <a href="tel:+393207062529" class="font-semibold text-brand-navy hover:text-brand-gold text-sm transition-colors">(+39) 320.7062529</a>
                             </div>
                             <div class="flex gap-2">
-                                <a href="tel:+393207062529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center transition-colors" title="Chiama Salvatore">
-                                    <i class="fa-solid fa-phone text-xs"></i>
-                                </a>
-                                <a href="https://wa.me/393207062529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center transition-colors" title="WhatsApp Salvatore">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                </a>
+                                <a href="tel:+393207062529" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-700 flex items-center justify-center transition-colors" title="Chiama Salvatore"><i class="fa-solid fa-phone text-xs"></i></a>
+                                <a href="https://wa.me/393207062529" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-700 flex items-center justify-center transition-colors" title="WhatsApp Salvatore"><i class="fa-brands fa-whatsapp text-sm"></i></a>
                             </div>
                         </div>
 
                         <hr class="border-slate-100">
 
-                        <!-- CIN Codes -->
                         <div class="text-xs text-slate-500">
                             <span class="font-semibold text-brand-navy">CIN:</span> IT081008C2DJACVO3G - IT081008C2M3QU2WF9
                         </div>
                     </div>
                 </div>
 
-                <!-- WhatsApp Booking Form Column -->
                 <div class="lg:col-span-3 bg-white rounded-3xl p-6 sm:p-10 shadow-lg border border-slate-200/70">
                     <form id="contact-form" class="space-y-5">
                         <div class="grid sm:grid-cols-2 gap-5">
@@ -953,6 +851,13 @@
                             <textarea id="f-message" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm transition-all resize-none"></textarea>
                         </div>
 
+                        <div class="flex items-start gap-2.5 pt-1">
+                            <input id="f-privacy" type="checkbox" required class="mt-1 h-4 w-4 rounded border-slate-300 text-brand-navy focus:ring-brand-navy">
+                            <label for="f-privacy" class="text-xs text-slate-600 leading-relaxed">
+                                <span data-i18n="form_privacy_pre">Ho letto e accetto l'</span><a href="privacy-cookie.html#privacy" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-brand-navy hover:text-brand-gold" data-i18n="form_privacy_link">Informativa sulla Privacy</a><span data-i18n="form_privacy_post"> per l'invio della richiesta di disponibilità via WhatsApp.</span>
+                            </label>
+                        </div>
+
                         <div class="pt-2">
                             <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-md transition-all inline-flex items-center justify-center gap-2.5">
                                 <i class="fa-brands fa-whatsapp text-xl"></i>
@@ -961,7 +866,6 @@
                         </div>
                     </form>
 
-                    <!-- Confirmation Banner -->
                     <div id="form-success" class="hidden mt-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm text-center font-medium">
                         <i class="fa-solid fa-circle-check mr-2"></i>
                         <span data-i18n="form_success_msg">Apertura di WhatsApp in corso con i dati della tua richiesta...</span>
@@ -994,8 +898,15 @@
                 </div>
             </div>
 
-            <div class="pt-6 text-center text-xs text-slate-400">
-                © <span id="current-year"></span> EriceIn Appartamenti. Tutti i diritti riservati.
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>
+                    © <span id="current-year"></span> EriceIn Appartamenti — Salvatore Modica (C.F. MDCSVT72C25B149I)
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <a href="privacy-cookie.html#privacy" class="hover:text-white underline underline-offset-2 transition-colors" data-i18n="footer_privacy">Privacy Policy</a>
+                    <a href="privacy-cookie.html#cookie" class="hover:text-white underline underline-offset-2 transition-colors" data-i18n="footer_cookie">Cookie Policy</a>
+                    <a href="privacy-cookie.html#regole" class="hover:text-white underline underline-offset-2 transition-colors" data-i18n="footer_rules">Regole della Casa</a>
+                </div>
             </div>
         </div>
     </footer>
@@ -1004,29 +915,19 @@
     <div id="apt-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
         <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative">
             
-            <!-- Close Button -->
             <button type="button" onclick="closeModal()" aria-label="Chiudi" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-brand-navy hover:text-white text-slate-800 shadow-md flex items-center justify-center transition-colors">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
 
-            <!-- Modal Main Image Slider -->
             <div class="relative bg-slate-900 h-72 sm:h-96 overflow-hidden rounded-t-3xl">
                 <img id="modal-main-img" src="" alt="" class="w-full h-full object-cover transition-opacity duration-300">
-                
-                <button type="button" onclick="changeModalPhoto(-1)" aria-label="Foto precedente" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <button type="button" onclick="changeModalPhoto(1)" aria-label="Foto successiva" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-
+                <button type="button" onclick="changeModalPhoto(-1)" aria-label="Foto precedente" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors"><i class="fa-solid fa-chevron-left"></i></button>
+                <button type="button" onclick="changeModalPhoto(1)" aria-label="Foto successiva" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-colors"><i class="fa-solid fa-chevron-right"></i></button>
                 <div id="modal-counter" class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-black/60 text-white text-xs font-semibold">1 / 5</div>
             </div>
 
-            <!-- Modal Thumbnails -->
             <div id="modal-thumbs" class="grid grid-cols-5 gap-2 p-4 bg-slate-50 border-b border-slate-200"></div>
 
-            <!-- Modal Details -->
             <div class="p-6 sm:p-8">
                 <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
                     <div>
@@ -1055,20 +956,17 @@
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
-        // Mobile Menu Toggle & Auto-close on link click
-const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
 
-mobileMenuBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
-});
-
-mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-    });
-});
-        // Date Validation (Check-out >= Check-in)
         const checkinInput = document.getElementById('f-checkin');
         const checkoutInput = document.getElementById('f-checkout');
         checkinInput.addEventListener('change', () => {
@@ -1078,7 +976,6 @@ mobileMenu.querySelectorAll('a').forEach(link => {
             }
         });
 
-        // Translations Dictionary (IT / EN / FR / DE / PL)
         const translations = {
             it: {
                 nav_about: "La Posizione",
@@ -1090,7 +987,7 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 nav_contact: "Contatti",
                 nav_book: "Prenota",
                 hero_badge: "Erice Casa Santa • 800m dal mare",
-                hero_title: "Il tuo relax tra il mare di Erice e il fascino del borgo",
+                hero_title: "Appartamenti Vacanze a Erice Mare – Trapani – Sicilia",
                 hero_subtitle: "Scopri i nostri due appartamenti, Platani e Pergusa, da 1 a 5 persone. Comfort, posizione strategica e un rilassante patio in comune attrezzato.",
                 hero_cta_primary: "Scopri gli Appartamenti",
                 hero_cta_secondary: "Richiedi Disponibilità",
@@ -1152,8 +1049,8 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 faq_4_a: "Il patio esterno è attrezzato e in comune tra gli appartamenti Platani e Pergusa: perfetto per colazioni all'aperto o momenti di relax dopo la spiaggia.",
                 faq_5_q: "Quali servizi sono inclusi negli appartamenti?",
                 faq_5_a: "Ogni appartamento dispone di Wi-Fi gratuito, aria condizionata, cucina completamente attrezzata (stoviglie, frigorifero, macchina del caffè) e accesso al patio condiviso.",
-                faq_6_q: "Come funzionano check-in, check-out e prenotazione diretta?",
-                faq_6_a: "Scrivici direttamente su WhatsApp a Salvatore (320 7062529) o Anna (320 4986529) oppure compila il modulo qui sotto: concordiamo volentieri gli orari di arrivo e ti inviamo la migliore offerta senza commissioni.",
+                faq_6_q: "Come funzionano check-in, check-out, tassa di soggiorno e prenotazione diretta?",
+                faq_6_a: "Il check-in è dalle 14:00 alle 18:30 e il check-out entro le 10:00 (orari diversi da concordare). La tassa di soggiorno è di 1€ a persona a notte. Scrivici direttamente su WhatsApp a Salvatore (320 7062529) o Anna (320 4986529) oppure compila il modulo qui sotto per la migliore offerta senza commissioni.",
                 faq_7_q: "Come andare al centro di Trapani?",
                 faq_7_a: "Bastano pochi minuti di auto: puoi parcheggiare comodamente dentro Piazza Vittorio Emanuele e poi proseguire a piedi verso il centro storico. Comodissimo anche per il prezzo: dentro Piazza Vittorio le strisce blu costano meno.",
                 faq_8_q: "Come andare alle Isole Egadi?",
@@ -1174,9 +1071,15 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 form_apt_both: "Entrambi gli appartamenti",
                 form_guests: "Numero Ospiti",
                 form_message: "Messaggio / Richieste particolari",
+                form_privacy_pre: "Ho letto e accetto l'",
+                form_privacy_link: "Informativa sulla Privacy",
+                form_privacy_post: " per l'invio della richiesta di disponibilità via WhatsApp.",
                 form_submit: "Invia Richiesta su WhatsApp",
                 form_success_msg: "Apertura di WhatsApp in corso con i dati della tua richiesta...",
                 footer_desc: "EriceIn Appartamenti — Appartamenti Platani e Pergusa (1–5 persone) con patio in comune a 800m dal mare.",
+                footer_privacy: "Privacy Policy",
+                footer_cookie: "Cookie Policy",
+                footer_rules: "Regole della Casa",
                 modal_cta: "Richiedi disponibilità",
                 modal_close: "Chiudi"
             },
@@ -1252,8 +1155,8 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 faq_4_a: "The outdoor patio is equipped and shared between the Platani and Pergusa apartments: ideal for outdoor breakfasts or relaxing after the beach.",
                 faq_5_q: "What amenities are included in the apartments?",
                 faq_5_a: "Each apartment includes free Wi-Fi, air conditioning, a fully equipped kitchen (cookware, fridge, coffee machine), and access to the shared patio.",
-                faq_6_q: "How do check-in, check-out, and direct booking work?",
-                faq_6_a: "Message Salvatore (+39 320 7062529) or Anna (+39 320 4986529) directly on WhatsApp, or fill out the form below: we are happy to arrange arrival times and offer the best commission-free rate.",
+                faq_6_q: "How do check-in, check-out, tourist tax, and direct booking work?",
+                faq_6_a: "Check-in is from 14:00 to 18:30 and check-out by 10:00 (different times can be arranged). Tourist tax is €1 per person per night. Message Salvatore (+39 320 7062529) or Anna (+39 320 4986529) directly on WhatsApp, or fill out the form below for the best commission-free rate.",
                 faq_7_q: "How to get to the center of Trapani?",
                 faq_7_a: "Just a few minutes by car: you can easily park inside Piazza Vittorio Emanuele and then walk to the historic center. Very convenient—blue-line paid parking inside Piazza Vittorio is cheaper.",
                 faq_8_q: "How to get to the Egadi Islands?",
@@ -1274,9 +1177,15 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 form_apt_both: "Both apartments",
                 form_guests: "Number of Guests",
                 form_message: "Message / Special requests",
+                form_privacy_pre: "I have read and accept the ",
+                form_privacy_link: "Privacy Policy",
+                form_privacy_post: " to send my availability inquiry via WhatsApp.",
                 form_submit: "Send Inquiry via WhatsApp",
                 form_success_msg: "Opening WhatsApp with your inquiry details...",
                 footer_desc: "EriceIn Appartamenti — Platani and Pergusa apartments (1–5 guests) with shared patio 800m from the sea.",
+                footer_privacy: "Privacy Policy",
+                footer_cookie: "Cookie Policy",
+                footer_rules: "House Rules",
                 modal_cta: "Request availability",
                 modal_close: "Close"
             },
@@ -1352,8 +1261,8 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 faq_4_a: "Le patio extérieur est aménagé et partagé entre les appartements Platani et Pergusa : idéal pour les petits-déjeuners en plein air ou se détendre après la plage.",
                 faq_5_q: "Quels services sont inclus dans les appartements ?",
                 faq_5_a: "Chaque appartement dispose du Wi-Fi gratuit, de la climatisation, d'une cuisine entièrement équipée (vaisselle, réfrigérateur, machine à café) et de l'accès au patio commun.",
-                faq_6_q: "Comment fonctionnent l'arrivée, le départ et la réservation directe ?",
-                faq_6_a: "Écrivez directement sur WhatsApp à Salvatore (+39 320 7062529) ou Anna (+39 320 4986529) ou remplissez le formulaire ci-dessous : nous nous adaptons volontiers à vos horaires et vous proposons le meilleur tarif sans commission.",
+                faq_6_q: "Comment fonctionnent l'arrivée, le départ, la taxe de séjour et la réservation directe ?",
+                faq_6_a: "L'arrivée est possible de 14h00 à 18h30 et le départ avant 10h00 (autres horaires à convenir). La taxe de séjour est de 1 € par personne et par nuit. Écrivez sur WhatsApp à Salvatore (+39 320 7062529) ou Anna (+39 320 4986529) ou remplissez le formulaire ci-dessous.",
                 faq_7_q: "Comment aller au centre de Trapani ?",
                 faq_7_a: "À quelques minutes en voiture : vous pouvez vous garer facilement sur la Piazza Vittorio Emanuele puis continuer à pied vers le centre historique. Très pratique : le stationnement payant (lignes bleues) y est moins cher.",
                 faq_8_q: "Comment aller aux Îles Égades ?",
@@ -1374,9 +1283,15 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 form_apt_both: "Les deux appartements",
                 form_guests: "Nombre d'hôtes",
                 form_message: "Message / Demandes particulières",
+                form_privacy_pre: "J'ai lu et j'accepte la ",
+                form_privacy_link: "Politique de Confidentialité",
+                form_privacy_post: " pour envoyer ma demande de disponibilité via WhatsApp.",
                 form_submit: "Envoyer sur WhatsApp",
                 form_success_msg: "Ouverture de WhatsApp avec les détails de votre demande...",
                 footer_desc: "EriceIn Appartamenti — Appartements Platani et Pergusa (1–5 pers.) avec patio commun à 800m de la mer.",
+                footer_privacy: "Confidentialité",
+                footer_cookie: "Politique Cookies",
+                footer_rules: "Règlement intérieur",
                 modal_cta: "Demander la disponibilité",
                 modal_close: "Fermer"
             },
@@ -1452,8 +1367,8 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 faq_4_a: "Der ausgestattete Patio wird von den Apartments Platani und Pergusa gemeinsam genutzt – ideal für Frühstück im Freien oder zum Entspannen nach dem Strand.",
                 faq_5_q: "Welche Ausstattung ist in den Apartments enthalten?",
                 faq_5_a: "Jedes Apartment verfügt über kostenloses WLAN, Klimaanlage, eine voll ausgestattete Küche (Geschirr, Kühlschrank, Kaffeemaschine) und Zugang zum gemeinsamen Patio.",
-                faq_6_q: "Wie funktionieren Check-in, Check-out und Direktbuchung?",
-                faq_6_a: "Schreiben Sie Salvatore (+39 320 7062529) oder Anna (+39 320 4986529) direkt per WhatsApp oder nutzen Sie das Formular unten – wir stimmen die Ankunftszeiten gerne ab und bieten den besten Preis ohne Provisionen.",
+                faq_6_q: "Wie funktionieren Check-in, Check-out, Kurtaxe und Direktbuchung?",
+                faq_6_a: "Check-in ist von 14:00 bis 18:30 Uhr und Check-out bis 10:00 Uhr (andere Zeiten nach Absprache). Die Kurtaxe beträgt 1 € pro Person und Nacht. Schreiben Sie Salvatore (+39 320 7062529) oder Anna (+39 320 4986529) direkt per WhatsApp oder nutzen Sie das Formular unten.",
                 faq_7_q: "Wie kommt man ins Zentrum von Trapani?",
                 faq_7_a: "Nur wenige Minuten mit dem Auto: Parken Sie bequem auf der Piazza Vittorio Emanuele und gehen Sie dann zu Fuß in die Altstadt. Sehr praktisch: Die blauen Parkzonen dort sind günstiger.",
                 faq_8_q: "Wie kommt man zu den Ägadischen Inseln?",
@@ -1474,9 +1389,15 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 form_apt_both: "Beide Apartments",
                 form_guests: "Anzahl Gäste",
                 form_message: "Nachricht / Besondere Wünsche",
+                form_privacy_pre: "Ich habe die ",
+                form_privacy_link: "Datenschutzerklärung",
+                form_privacy_post: " gelesen und akzeptiere sie für die Anfrage per WhatsApp.",
                 form_submit: "Anfrage per WhatsApp senden",
                 form_success_msg: "WhatsApp wird mit Ihren Anfragedaten geöffnet...",
                 footer_desc: "EriceIn Appartamenti — Apartments Platani und Pergusa (1–5 Pers.) mit Patio, 800m zum Meer.",
+                footer_privacy: "Datenschutz",
+                footer_cookie: "Cookie-Richtlinie",
+                footer_rules: "Hausordnung",
                 modal_cta: "Verfügbarkeit anfragen",
                 modal_close: "Schließen"
             },
@@ -1552,8 +1473,8 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 faq_4_a: "Wyposażone patio jest wspólne dla apartamentów Platani i Pergusa – idealne na śniadania na świeżym powietrzu lub relaks po plaży.",
                 faq_5_q: "Jakie udogodnienia są w apartamentach?",
                 faq_5_a: "Każdy apartament posiada bezpłatne Wi-Fi, klimatyzację, w pełni wyposażoną kuchnię (naczynia, lodówka, ekspres do kawy) oraz dostęp do wspólnego patio.",
-                faq_6_q: "Jak wygląda zameldowanie, wymeldowanie i rezerwacja bezpośrednia?",
-                faq_6_a: "Napisz bezpośrednio na WhatsApp do Salvatore (+39 320 7062529) lub Anny (+39 320 4986529) albo wypełnij formularz poniżej: chętnie dopasujemy godziny przyjazdu i zaproponujemy najlepszą cenę bez prowizji.",
+                faq_6_q: "Jak wygląda zameldowanie, wymeldowanie, opłata klimatyczna i rezerwacja?",
+                faq_6_a: "Zameldowanie odbywa się w godzinach 14:00–18:30, a wymeldowanie do 10:00 (inne godziny do uzgodnienia). Opłata klimatyczna wynosi 1 € za osobę za noc. Napisz na WhatsApp do Salvatore (+39 320 7062529) lub Anny (+39 320 4986529) albo wypełnij formularz poniżej.",
                 faq_7_q: "Jak dotrzeć do centrum Trapani?",
                 faq_7_a: "Wystarczy kilka minut samochodem: możesz wygodnie zaparkować na Piazza Vittorio Emanuele i przejść pieszo do starego miasta. To bardzo wygodne – niebieskie strefy parkowania na tym placu są tańsze.",
                 faq_8_q: "Jak dotrzeć na Wyspy Egadzkie?",
@@ -1574,15 +1495,20 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 form_apt_both: "Oba apartamenty",
                 form_guests: "Liczba gości",
                 form_message: "Wiadomość / Życzenia specjalne",
+                form_privacy_pre: "Przeczytałem i akceptuję ",
+                form_privacy_link: "Politykę Prywatności",
+                form_privacy_post: ", aby wysłać zapytanie przez WhatsApp.",
                 form_submit: "Wyślij zapytanie na WhatsApp",
                 form_success_msg: "Otwieranie WhatsApp z danymi Twojego zapytania...",
                 footer_desc: "EriceIn Appartamenti — Apartamenty Platani i Pergusa (1–5 osób) ze wspólnym patio 800m od morza.",
+                footer_privacy: "Polityka Prywatności",
+                footer_cookie: "Pliki Cookie",
+                footer_rules: "Regulamin",
                 modal_cta: "Zapytaj o dostępność",
                 modal_close: "Zamknij"
             }
         };
 
-        // Apartments Data (5 JPG photos each inside images/)
         const apartments = [
             {
                 id: 'platani',
@@ -1659,8 +1585,8 @@ mobileMenu.querySelectorAll('a').forEach(link => {
             if (!translations[lang]) return;
             currentLang = lang;
             document.documentElement.lang = lang;
+            localStorage.setItem('ericein_lang', lang);
 
-            // Update active language button
             document.querySelectorAll('.lang-btn').forEach(btn => {
                 if (btn.dataset.langBtn === lang) {
                     btn.classList.add('bg-brand-navy', 'text-white');
@@ -1671,7 +1597,6 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 }
             });
 
-            // Update text elements
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.dataset.i18n;
                 if (translations[lang][key]) {
@@ -1703,7 +1628,6 @@ mobileMenu.querySelectorAll('a').forEach(link => {
 
                 return `
                     <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/70 flex flex-col">
-                        <!-- Card Carousel -->
                         <div class="relative h-72 bg-slate-900 overflow-hidden group">
                             <img id="card-img-${apt.id}" 
                                  src="${imgSrc}" 
@@ -1725,12 +1649,10 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                             </span>
                         </div>
 
-                        <!-- Card Thumbnails -->
                         <div class="grid grid-cols-5 gap-2 p-3 bg-slate-50 border-b border-slate-200">
                             ${thumbsHtml}
                         </div>
 
-                        <!-- Card Content -->
                         <div class="p-6 sm:p-8 flex-1 flex flex-col">
                             <div class="flex items-start justify-between gap-2 mb-2">
                                 <h3 class="font-serif text-2xl font-bold text-brand-navy">${apt.name[currentLang]}</h3>
@@ -1859,7 +1781,6 @@ mobileMenu.querySelectorAll('a').forEach(link => {
             document.getElementById('contatti').scrollIntoView({ behavior: 'smooth' });
         }
 
-        // Contact Form Handler -> Send via WhatsApp to Salvatore
         document.getElementById('contact-form').addEventListener('submit', function(e) {
             e.preventDefault();
 
@@ -1887,7 +1808,7 @@ mobileMenu.querySelectorAll('a').forEach(link => {
                 textLines.push(`Messaggio: ${message}`);
             }
 
-            const whatsappNumber = '393207062529'; // Salvatore
+            const whatsappNumber = '393207062529';
             const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(textLines.join('\n'))}`;
 
             document.getElementById('form-success').classList.remove('hidden');
@@ -1895,12 +1816,19 @@ mobileMenu.querySelectorAll('a').forEach(link => {
             this.reset();
         });
 
-        // Initialize (with automatic ?lang= URL parameter detection for hreflang SEO)
+        // Initialize: 1) ?lang= nell'URL  2) lingua salvata  3) lingua del browser
         (function initLanguage() {
             const params = new URLSearchParams(window.location.search);
             const urlLang = params.get('lang');
+            const savedLang = localStorage.getItem('ericein_lang');
+            const browserLang = (navigator.language || navigator.userLanguage || 'it').slice(0, 2).toLowerCase();
+
             if (urlLang && translations[urlLang]) {
                 setLanguage(urlLang);
+            } else if (savedLang && translations[savedLang]) {
+                setLanguage(savedLang);
+            } else if (translations[browserLang]) {
+                setLanguage(browserLang);
             } else {
                 renderApartments();
             }
